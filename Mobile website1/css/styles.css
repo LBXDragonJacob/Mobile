@@ -1,0 +1,125 @@
+ 
+
+ /* CSS Reset */
+ 
+ body, header, nav, main, footer, h1, div, img,article, section,aside,figure,figcaption { 
+  margin: 0;
+  padding: 0;
+  border: 0;
+ }
+/* Style rules for body and images */
+body {
+      background-color: rgb(215, 209, 209);
+}
+
+Container {
+            Width: 80%;
+            Margin: 0 auto;
+}
+img {
+      max-width: 100%;
+      display: block;
+}
+/* Style rule for header */
+Header {
+          float: left;
+          width: 25%;
+}
+/* Style for rules for navigation area */
+Nav {
+padding: 1%;
+  margin-bottom: 1%;
+}
+
+
+nav ul {
+        list-style-type: none;
+        margin: 0;
+        text-align: right;
+}
+
+nav li {
+        display: inline-block;
+        font-size: 1.5em;
+        font-family: Verdana, Arial, sans-serif;
+        font-weight: bold;
+}
+/* Style rules for main content */
+Main {
+        Clear: both;
+        background-color: rgb(150, 1, 249);
+        padding: 2%;
+}
+
+p {
+  font-family: "times new roman", times, serif;
+}
+
+a:link {
+ color: rgb(134, 39, 39);
+  text-decoration: none;
+}
+
+a:visited {
+  text-decoration: none;
+}
+
+#firstname {
+  background-color: yellow;
+}
+
+box-shadow {
+   box-shadow: 5px 10px;
+}
+
+
+ /* Media Query for Tablet Viewport */
+
+ @media screen and (min-width: 630px), print { 
+  
+  /* Tablet Viewport: Show tablet-desktop class, hide mobile class */
+  
+  .tablet-desktop {
+    display: block;
+  }
+
+  .mobile {
+    display: None;
+  }
+
+  /* Tablet Viewport: Style rule for header */
+  header {
+    position: static;
+    padding-bottom: 2%;
+  }
+
+  /* Tablet Viewport: Style rules for nav area */
+
+  nav li {
+    border-top: none;
+    display: inline-block; 
+    border-right: 1px solid #fff;
+  }
+
+  nav li:last-child {
+    border-right: none; 
+  }
+
+  nav li a {
+    padding: 0.1em 0.75em;
+  }
+
+  /* Tablet Viewport: Style rules for main content area */
+
+  main ul {
+    margin: 0 0 4% 10%;
+  }
+ .tel-num {
+    font-size: 1.25em;
+  }
+
+  .map {
+    width: 600px;
+    height: 450px;
+  }
+}
